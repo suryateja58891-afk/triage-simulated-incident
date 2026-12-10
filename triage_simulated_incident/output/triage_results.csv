@@ -1,0 +1,6 @@
+incident_id,timestamp,source_ip,event_type,severity,failed_logins,asset,description,priority,recommended_action
+INC001,2026-12-10 09:10,192.0.2.10,Multiple_Login_Failures,High,15,Workstation-01,Repeated failed login attempts,HIGH,Investigate repeated login failures
+INC002,2026-12-10 09:20,198.51.100.20,Port_Scan,Medium,0,Server-02,Unusual connection activity,MEDIUM,Review unusual connection activity
+INC003,2026-12-10 09:30,203.0.113.15,Malware_Alert,Critical,0,Workstation-03,Synthetic malware detection alert,CRITICAL,Immediate analyst review
+INC004,2026-12-10 09:40,192.0.2.25,Normal_Login,Low,0,Workstation-04,Successful normal login,LOW,Routine monitoring
+INC005,2026-12-10 09:50,198.51.100.30,Multiple_Login_Failures,High,12,Server-01,Repeated failed login attempts,HIGH,Investigate repeated login failures

@@ -1,0 +1,3 @@
+Critical malware alert: Expected=CRITICAL, Observed=CRITICAL, Result=PASS
+Repeated login failures: Expected=HIGH, Observed=HIGH, Result=PASS
+Normal login: Expected=LOW, Observed=LOW, Result=PASS
